@@ -1,0 +1,6 @@
+{
+  "name": "informaticswithzuleykha",
+  "description": "Bütün yaşlar və səviyyələr üçün oyunlaşdırılmış, interaktiv Azərbaycan dilli informatika öyrənmə platforması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
